@@ -1,0 +1,11 @@
+[package]
+name = "shuwei-windows"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+mxc-sdk = { version = "=1.1.0", default-features = false }
+same-file = "1"
+shuwei-core.workspace = true
+tracing.workspace = true
